@@ -1,44 +1,235 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My SCST1133 E-Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YOUR NAME | SCST1133 E-Portfolio</title>
+<meta name="description" content="E-portfolio of YOUR NAME, Computer Science (Data Engineering) student: SCST1133 learning journey, artifacts and reflections.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Your Name</h1>
-    <p>SCST1133 Data Engineering Ecosystem</p>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#work">Selected Work</a>
-      <a href="#reflection">Reflection</a>
-    </nav>
-  </header>
+<a class="skip" href="#main">Skip to content</a>
 
-  <main>
-    <section id="about">
-      <h2>Professional Profile</h2>
-      <p>Write a short professional introduction here.</p>
-    </section>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">YOUR NAME</a>
+    <ul>
+      <li><a href="#about">Profile</a></li>
+      <li><a href="#journey">Learning journey</a></li>
+      <li><a href="#work">Selected work</a></li>
+      <li><a href="#summary">Learning summary</a></li>
+      <li><a href="#sources">Sources</a></li>
+    </ul>
+  </div>
+</nav>
 
-    <section id="work">
-      <h2>Selected Work</h2>
-      <article>
-        <h3>Design Thinking and Figma</h3>
-        <img src="images/project-screenshot.png"
-             alt="Screenshot of my Figma prototype">
-        <p>Explain the artifact and your contribution.</p>
-      </article>
-    </section>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <!-- Add the official UTM Faculty of Computing logo here. Do not stretch or recolour it. -->
+      <img class="logo" src="images/utm-faculty-of-computing-logo.png" alt="Universiti Teknologi Malaysia, Faculty of Computing logo">
+      <h1>YOUR NAME</h1>
+      <p class="role">Aspiring Data Engineer</p>
+      <p>Bachelor of Computer Science (Data Engineering) with Honours student at Universiti Teknologi Malaysia. I want to build reliable data pipelines that turn raw data into something people can trust and use. This portfolio shows how SCST1133 shaped that goal.</p>
+      <div class="btns">
+        <a class="btn primary" href="#work">View selected work</a>
+        <a class="btn" href="https://github.com/YOUR-USERNAME">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/YOUR-USERNAME">LinkedIn</a>
+      </div>
+    </div>
+    <img class="photo" src="images/profile-photo.jpg" alt="Profile photo of YOUR NAME">
+  </div>
+</header>
 
-    <section id="reflection">
-      <h2>Course Reflection</h2>
-      <p>Explain what you learned and what you would improve.</p>
-    </section>
-  </main>
+<main id="main">
 
-  <footer><p>© 2026 Your Name</p></footer>
+<!-- A. Home and professional profile -->
+<section id="about">
+  <div class="wrap">
+    <h2>Professional profile</h2>
+    <p class="lead">Who I am and where I want to go.</p>
+    <div class="grid2">
+      <div>
+        <p>Write 3 to 4 sentences in your own words. Say what you study, what draws you to data engineering, one thing you have built or done, and what you want to learn next. Keep it specific and professional.</p>
+        <h3 style="margin:24px 0 10px;font-size:1.1rem">Skills and interests</h3>
+        <ul class="tags">
+          <li class="tag">C++</li><li class="tag">Python</li><li class="tag">SQL</li>
+          <li class="tag">Git and GitHub</li><li class="tag">HTML / CSS</li><li class="tag">Figma</li>
+          <li class="tag">Data pipelines</li><li class="tag">Data quality</li><li class="tag">Problem solving</li>
+        </ul>
+      </div>
+      <ul class="facts">
+        <li><b>Programme</b> <span>Bachelor of Computer Science (Data Engineering) with Honours</span></li>
+        <li><b>University</b> <span>Universiti Teknologi Malaysia, Faculty of Computing</span></li>
+        <li><b>Career goal</b> <span>Data Engineer</span></li>
+        <li><b>Courses</b> <span>SCST1133 Data Engineering Ecosystem, SCSE1013 Fundamental Programming Concepts, SCSC1013 Computer System and Organization</span></li>
+        <li><b>Extras</b> <span>Add certificates, workshops, badges, awards, volunteering or leadership here.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- B. Learning journey -->
+<section id="journey">
+  <div class="wrap">
+    <h2>Learning journey</h2>
+    <p class="lead">SCST1133 moves through six themes. Each one builds on the one before it.</p>
+    <ol class="pipe">
+      <li><b>Foundations</b><span>Computing concepts and digital tools</span></li>
+      <li><b>Landscape</b><span>Data engineering and the data landscape</span></li>
+      <li><b>Ecosystem</b><span>Industry roles, components and collaboration</span></li>
+      <li><b>Lifecycle</b><span>Data acquisition and engineering workflow</span></li>
+      <li><b>Responsibility</b><span>Management, governance and ethics</span></li>
+      <li><b>Innovation</b><span>Emerging areas and design thinking</span></li>
+    </ol>
+    <p style="margin-top:24px;max-width:70ch">Add 4 to 6 sentences here connecting the themes to your own experience. Example: how learning the foundations made the lifecycle easier to understand, and how governance and ethics changed the way you think about data you collect.</p>
+    <div class="clo">
+      <div><b>CLO1 Explain</b><p>IT concepts and their role in data-driven systems, using systems thinking.</p></div>
+      <div><b>CLO2 Construct</b><p>A basic data engineering lifecycle using suitable technologies, practices and standards.</p></div>
+      <div><b>CLO3 Develop</b><p>A prototype for the data engineering ecosystem and lifecycle, showing ethics and professional responsibility.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- C and D. Selected work, each with its own reflection -->
+<section id="work" style="background:color-mix(in srgb,var(--line) 35%,transparent)">
+  <div class="wrap">
+    <h2>Selected work and reflections</h2>
+    <p class="lead">Each artifact has its own reflection: what I made, the concept behind it, a challenge, the CLO it supports, and what I would improve.</p>
+
+    <article class="art" id="figma">
+      <header><h3>Design Thinking and Figma prototype</h3><span class="clo-tag">CLO3</span></header>
+      <div class="cols">
+        <div>
+          <img src="images/figma-screenshot.png" alt="Screenshot of my Figma prototype showing the main screen">
+          <div class="links"><a href="https://www.figma.com/YOUR-PROTOTYPE-LINK">Open prototype</a></div>
+        </div>
+        <dl class="ref">
+          <div><dt>What I created and my contribution</dt><dd>State the problem, your idea and exactly which part you did.</dd></div>
+          <div><dt>Concept or practice applied</dt><dd>Name the design thinking stage and how the data would flow through the app.</dd></div>
+          <div><dt>Challenge or decision</dt><dd>Describe one real challenge and how you responded.</dd></div>
+          <div><dt>Course learning outcome</dt><dd>Explain how this shows CLO3.</dd></div>
+          <div><dt>Next improvement</dt><dd>One specific change, such as testing with real users.</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <article class="art" id="talk">
+      <header><h3>Industry talk</h3><span class="clo-tag">CLO1</span></header>
+      <div class="cols">
+        <div>
+          <img src="images/industry-talk.png" alt="Poster or photo from the industry talk">
+          <div class="links"><a href="artifacts/industry-talk.pdf">Open report (PDF)</a></div>
+        </div>
+        <dl class="ref">
+          <div><dt>What I created and my contribution</dt><dd>Speaker, topic and your part of the group report.</dd></div>
+          <div><dt>Concept or practice applied</dt><dd>Link the talk to a real data engineering practice or role.</dd></div>
+          <div><dt>Challenge or decision</dt><dd>What was hard to understand, and how you worked it out.</dd></div>
+          <div><dt>Course learning outcome</dt><dd>Explain how this shows CLO1.</dd></div>
+          <div><dt>Next improvement</dt><dd>What you would research or ask next.</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <article class="art" id="visit">
+      <header><h3>Industry visit</h3><span class="clo-tag">CLO1</span></header>
+      <div class="cols">
+        <div>
+          <img src="images/industry-visit.jpg" alt="Approved photograph from the industry visit">
+          <div class="links"><a href="artifacts/industry-visit.pdf">Open report (PDF)</a></div>
+        </div>
+        <dl class="ref">
+          <div><dt>What I created and my contribution</dt><dd>Where you went, what you observed and what you wrote.</dd></div>
+          <div><dt>Concept or practice applied</dt><dd>Which tools, roles or workflows you saw in real use.</dd></div>
+          <div><dt>Challenge or decision</dt><dd>Something that differed from what you expected.</dd></div>
+          <div><dt>Course learning outcome</dt><dd>Explain how this shows CLO1.</dd></div>
+          <div><dt>Next improvement</dt><dd>A follow-up question or skill to build.</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <article class="art" id="lifecycle">
+      <header><h3>Data engineering lifecycle video</h3><span class="clo-tag">CLO2</span></header>
+      <div class="cols">
+        <div>
+          <!-- Replace VIDEO_ID with your YouTube video ID -->
+          <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Data engineering lifecycle video" loading="lazy" allowfullscreen></iframe>
+          <div class="links"><a href="artifacts/lifecycle-storyboard.pdf">Storyboard (PDF)</a></div>
+        </div>
+        <dl class="ref">
+          <div><dt>What I created and my contribution</dt><dd>The lifecycle stages your video explains and which parts you made.</dd></div>
+          <div><dt>Concept or practice applied</dt><dd>Ingestion, storage, transformation and serving, and how they connect.</dd></div>
+          <div><dt>Challenge or decision</dt><dd>For example, where data validation should happen and why.</dd></div>
+          <div><dt>Course learning outcome</dt><dd>Explain how this shows CLO2.</dd></div>
+          <div><dt>Next improvement</dt><dd>Add an example showing how one data quality check affects the next stage.</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <article class="art" id="acquisition">
+      <header><h3>Data acquisition work and project presentation</h3><span class="clo-tag">CLO2, CLO3</span></header>
+      <div class="cols">
+        <div>
+          <img src="images/data-acquisition.png" alt="Screenshot of the dataset or presentation slide">
+          <div class="links"><a href="artifacts/presentation.pdf">Slides (PDF)</a><a href="https://github.com/YOUR-USERNAME/YOUR-REPO">Code and data</a></div>
+        </div>
+        <dl class="ref">
+          <div><dt>What I created and my contribution</dt><dd>Dataset, collection method, tools and output. Add the group case study if it applies.</dd></div>
+          <div><dt>Concept or practice applied</dt><dd>Data quality checks, ETL or ELT, or architecture trade-offs.</dd></div>
+          <div><dt>Challenge or decision</dt><dd>A limitation in the data or a choice you had to defend.</dd></div>
+          <div><dt>Course learning outcome</dt><dd>Explain how this shows CLO2 and CLO3, including ethics.</dd></div>
+          <div><dt>Next improvement</dt><dd>What you would automate or validate better.</dd></div>
+        </dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- E. Course learning summary -->
+<section id="summary">
+  <div class="wrap">
+    <h2>Course learning summary</h2>
+    <p class="lead">What I gained and where I am going next.</p>
+    <div class="grid2">
+      <div>
+        <h3 style="font-size:1.1rem;margin-bottom:8px">Knowledge and skills gained</h3>
+        <p>Write 4 to 5 sentences covering the concepts and tools you can now explain or use.</p>
+        <h3 style="font-size:1.1rem;margin:20px 0 8px">How my view of data engineering changed</h3>
+        <p>Explain what you believed at the start and what you understand now.</p>
+      </div>
+      <div>
+        <h3 style="font-size:1.1rem;margin-bottom:8px">Areas to develop further</h3>
+        <ul class="plain">
+          <li>Name a technical skill, such as SQL, Python pipelines or cloud platforms.</li>
+          <li>Name a practice, such as data governance or testing.</li>
+          <li>Name one concrete step you will take this semester.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- F. Sources and acknowledgements -->
+<section id="sources" class="dark">
+  <div class="wrap">
+    <h2>Sources and acknowledgements</h2>
+    <p class="lead">Credit for everything that is not entirely my own work.</p>
+    <ul class="plain">
+      <li>Logo: official UTM Faculty of Computing logo, used without changes.</li>
+      <li>Images and icons: list the source and licence for each.</li>
+      <li>Code and templates: list any starter code, such as the SCST1133 starter template, and what you changed.</li>
+      <li>Fonts: IBM Plex Sans and Space Grotesk, via Google Fonts.</li>
+      <li>Datasets and group work: name the source and your group members.</li>
+    </ul>
+    <p class="note"><b>Digital and AI tools:</b> State which tools you used, what for, and how you checked the result. Follow the course instructions. Example: "I used an AI assistant to help structure the page layout. I wrote all reflections myself and reviewed the final code."</p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">&copy; <span id="yr">2026</span> YOUR NAME. SCST1133 Data Engineering Ecosystem, Universiti Teknologi Malaysia.</div></footer>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
 </body>
 </html>
