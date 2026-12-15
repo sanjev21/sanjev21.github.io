@@ -1,16 +1,16 @@
-# Hi, I'm YOUR NAME 👋
+# Hi, I'm SANJEV 👋
 
 **Computer Science (Data Engineering) student at UTM** | Aspiring Data Engineer | C++, Python, SQL
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-visit-2f5bff?style=for-the-badge)](https://YOUR-USERNAME.github.io/scst1133-eportfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-visit-2f5bff?style=for-the-badge)](https://sanjev21.github.io/scst1133-eportfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-USERNAME)
 [![Email](https://img.shields.io/badge/Email-contact-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
 
 ## About me
 - 🎓 Studying Bachelor of Computer Science (Data Engineering) with Honours, UTM
-- 🔭 Currently working on: YOUR CURRENT PROJECT
-- 🌱 Currently learning: YOUR TOPICS
-- 💬 Ask me about: YOUR STRENGTHS
+- 🔭 Currently working on: 
+- 🌱 Currently learning: 
+- 💬 Ask me about: 
 
 ## Tech stack
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
